@@ -1,0 +1,1 @@
+const a=require("express")();a.get("/",(q,r)=>r.send("IMPOSTOR1"));a.listen(process.env.PORT||8080);
